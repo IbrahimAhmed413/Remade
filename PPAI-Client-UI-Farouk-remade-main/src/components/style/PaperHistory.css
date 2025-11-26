@@ -1,0 +1,101 @@
+.main{
+  padding: 20px;
+}
+@media (max-width: 768px) {
+  .paper-history-container {
+    padding: 50px 10px 20px 10px !important;
+    margin: 0 !important;
+  }
+  .main {
+    margin-top: 10% !important;
+  }
+
+  .paper-history-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  .paper-history-info {
+    font-size: 10px !important;
+    padding: 8px 10px !important;
+    width: 100% !important;
+    margin-bottom: 10px !important;
+  }
+
+  .paper-history-search-container {
+    width: 80% !important;
+    /* position: relative; */
+  }
+
+  .paper-history-search-input {
+    /* width: 100% !important; */
+    padding-right: 40px !important;
+  }
+
+  .paper-history-search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .paper-history-info-container {
+    flex-direction: row !important;
+    gap: 5% !important;
+    width: 45vw !important;
+    margin-bottom: 20px !important;
+  }
+  .paper-history-tag {
+    margin-right: 0px !important;
+    margin-bottom: 20px !important;
+  }
+}
+@media (max-width: 320px) {
+  .paper-history-container {
+    padding: 50px 10px 20px 10px !important;
+    margin: 0 !important;
+  }
+
+  .main {
+    margin-top: 20% !important;
+    padding: 0 !important;
+  }
+
+  .paper-history-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  .paper-history-info {
+    font-size: 10px !important;
+    padding: 8px 10px !important;
+    width: 100% !important;
+    margin-bottom: 10px !important;
+  }
+
+  .paper-history-search-container {
+    width: 80% !important;
+    /* position: relative; */
+  }
+
+  .paper-history-search-input {
+    /* width: 100% !important; */
+    padding-right: 40px !important;
+  }
+
+  .paper-history-search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .paper-history-info-container {
+    flex-direction: row !important;
+    gap: 5% !important;
+    width: 45vw !important;
+    margin-bottom: 20px !important;
+  }
+  .paper-history-tag {
+    margin-right: 0px !important;
+    margin-bottom: 20px !important;
+  }
+}
